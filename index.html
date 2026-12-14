@@ -86,7 +86,7 @@
           <div class="piece-body">
             <p>I simulated, with the WRF weather model, the September 2019 cut-off low (DANA) that hit the Vega Baja del Segura in Alicante and the Campo de Cartagena in Murcia. The WRF mesoscale model ran on nested 9 km and 3 km domains forced by ERA5, and a sensitivity experiment compared high-resolution (5 km) sea-surface temperature with the standard data.</p>
             <p>I built the verification system in Python (xarray, wrf-python, NumPy, Matplotlib) and tested it against AEMET stations and the ROCIO grid with Bias, MAE, RMSE, POD, FAR, CSI, TSS, Pearson correlation, the SAL spatial method and paired t-tests.</p>
-            <p class="result">Compared with the standard configuration, on the peak-rainfall day the new set-up cut the mean absolute error from 36.2 to 31.3 mm (−13.5%, p &lt; 0.001) and the station bias from −11.2 to −0.7 mm: more reliable rainfall forecasts for flood early warning.</p>
+            <p class="result">Compared with the standard configuration, the station bias on the peak day fell from −11.2 to −0.7 mm, and the mean absolute error dropped by up to 13.5% (36.2 to 31.3 mm on 13 September, p &lt; 0.001): more reliable rainfall guidance for flood early warning.</p>
             <p class="links"><a href="https://github.com/Pablomb7/dana-2019-wrf-verification" rel="noopener">Code on GitHub</a> <a href="https://drive.google.com/drive/folders/176X8IGi-cGaswU5q1ZkTnc96V1bDMMqp?usp=sharing" rel="noopener">Animations</a></p>
           </div>
         </article>
@@ -137,10 +137,10 @@
         </figure>
                         <ul class="plain">
               <li><strong>Climate trends in Alicante, 1951–2020.</strong> Python analysis (pandas, NumPy, Matplotlib) of gridded data in five 30-year periods. The mean maximum temperature rose from 21.50 to 22.06&nbsp;°C between 1951–80 and 1991–2020, the minimum by more than 0.7&nbsp;°C, and rain became less frequent but more intense.
-                <span class="links"><a href="https://drive.google.com/file/d/1cbsa89r28b_fV1gGC4pHdYq_iFIHewLI/view?usp=sharing" rel="noopener">Report</a> <a href="https://github.com/Pablomb7/alicante-climate-trends" rel="noopener">Code on GitHub</a></span></li>
-              <li><strong>Warming in three settings.</strong> A comparison of an urban coastal site, a coastal airport and inland Albacete, with recommendations on heat islands, water management and heat-wave alerts.
-                <span class="links"><a href="https://drive.google.com/file/d/1b80MGNiynSYBhyy2Nk-NEs7Zu5IsZMqi/view?usp=sharing" rel="noopener">Report</a> <a href="https://github.com/Pablomb7/warming-three-sites" rel="noopener">Code on GitHub</a></span></li>
-              <li><strong>Forecast verification exercises.</strong> Deterministic and probabilistic verification (Bias, RMSE, MAE, ACC, POD, FAR, CSI, Brier Score, reliability diagrams) using data from AEMET training courses, where I found a warm bias in airport temperature forecasts.
+                <span class="links"><a href="https://github.com/Pablomb7/alicante-climate-trends/blob/main/reports/AEMET_report_Alicante_climate_1951-2020.pdf" rel="noopener">Report</a> <a href="https://github.com/Pablomb7/alicante-climate-trends" rel="noopener">Code on GitHub</a></span></li>
+              <li><strong>Warming in three settings.</strong> A comparison of an urban coastal site, a coastal airport and inland Albacete. Against the airport as a baseline, night-time temperatures in the city rose twice as fast (+0.95 vs +0.48&nbsp;°C, 1971–2000 to 1991–2020): the footprint of the urban heat island. Recommendations on heat islands, water management and heat-wave alerts.
+                <span class="links"><a href="https://github.com/Pablomb7/warming-three-sites/blob/main/reports/AEMET_report_warming_three_stations.pdf" rel="noopener">Report</a> <a href="https://github.com/Pablomb7/warming-three-sites" rel="noopener">Code on GitHub</a></span></li>
+              <li><strong>Forecast verification exercises.</strong> Deterministic and probabilistic verification (Bias, RMSE, MAE, ACC, POD, FAR, CSI, Brier Score, reliability diagrams) using data from AEMET training courses, where I found a warm bias in airport temperature forecasts. I later turned the repeated course code into <em>fcverif</em>, a tested Python package that also compares a model with persistence and climatology baselines (it fixed a mix-up between false alarm ratio and false alarm rate in the original code).
                 <span class="links"><a href="https://github.com/Pablomb7/forecast-verification" rel="noopener">Code on GitHub</a></span></li>
               <li><strong>Supercomputing and model data.</strong> I set up OpenIFS on the ECMWF HPC cluster (Linux), turned EC-Earth4 output (NetCDF and GRIB) into global seasonal maps, and visualised NASA satellite data.</li>
             </ul>
@@ -233,7 +233,7 @@
           </div>
           <div class="edu">
             <h3>BSc in Physics</h3>
-            <p class="where">University of Alicante. 2022 to 2026. GPA 7.72 out of 10. Relevant coursework: numerical methods and computation, mathematical methods for physics, differential equations, statistical mechanics, modelling in physics, experimental techniques I–IV.</p>
+            <p class="where">University of Alicante. 2022 to 2026. GPA 7.72 out of 10. Relevant coursework: numerical methods and computation, mathematical methods for physics, differential equations, statistical mechanics, modelling in physics, physics of the Earth and atmosphere, experimental techniques I–IV.</p>
           </div>
         </div>
         <div>
